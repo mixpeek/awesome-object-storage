@@ -302,6 +302,11 @@ The most important number nobody compares: **what does it cost to leave?**
 - [mc (MinIO Client)](https://min.io/docs/minio/linux/reference/minio-mc.html) - MinIO's CLI. Works with any S3-compatible provider, not just MinIO.
 - [s3cmd](https://s3tools.org/s3cmd) - Older but reliable CLI. Good for scripting.
 
+### Web Clients
+
+- [Filestash](https://www.filestash.app/) - Self-hosted, AGPL-3.0 web file manager. Connects to S3-compatible buckets alongside SFTP, FTP, WebDAV and other backends.
+- [Nubbo](https://nubbo.app/) - Hosted web app that connects buckets from Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and other S3-compatible endpoints in one explorer. Uploads and downloads go between the browser and the bucket through presigned URLs. Free plan up to 2 buckets.
+
 ### SDKs
 
 - [AWS SDK for Python (boto3)](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html) - Works with any S3-compatible endpoint. The lingua franca.
