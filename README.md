@@ -305,7 +305,7 @@ The most important number nobody compares: **what does it cost to leave?**
 ### Web Clients
 
 - [Filestash](https://www.filestash.app/) - Self-hosted, AGPL-3.0 web file manager. Connects to S3-compatible buckets alongside SFTP, FTP, WebDAV and other backends.
-- [Nubbo](https://nubbo.app/) - Hosted web app that connects buckets from Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and other S3-compatible endpoints in one explorer. Uploads and downloads go between the browser and the bucket through presigned URLs. Free plan up to 2 buckets.
+- [Nubbo](https://nubbo.app/) - Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team.
 
 ### SDKs
 
