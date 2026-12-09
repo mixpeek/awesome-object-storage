@@ -8,7 +8,7 @@
 
 Choosing object storage looks simple until you're comparing 7 pricing dimensions, hidden retention policies, and "S3-compatible" claims that break on multipart uploads. We built this because we got tired of finding out about Wasabi's 90-day minimum retention policy AFTER migrating 50 TB.
 
-This list covers **23 providers** across hyperscalers, alternatives, edge/CDN-native, self-hosted, and decentralized options. Every claim is sourced. Every gotcha is real. PRs welcome.
+This list covers **24 providers** across hyperscalers, alternatives, edge/CDN-native, self-hosted, and decentralized options. Every claim is sourced. Every gotcha is real. PRs welcome.
 
 ## Contents
 
@@ -55,6 +55,7 @@ All prices are list prices in USD as of Q1 2026. Storage is per GB/month (standa
 | [Impossible Cloud](https://impossiblecloud.com/pricing)                             | $0.006          | $0          | Free            | 1     | 5 TB       | [Full](https://docs.impossiblecloud.com/)                                                            | Yes         | Yes        | Newer, EU-focused, limited track record                     |
 | [Rabata](https://rabata.io)                                                         | $0.010          | $0.01       | None            | 2     | 5 TB       | [Full](https://rabata.io/docs/s3-api)                                                                | —           | —          | No free egress; Backup plan billed in 10 TB increments      |
 | [STRG](https://strg.com/pricing) | $0.0068 | $0 | Unlimited | 1 | Not published | [Full](https://docs.strg.com/s3-api/overview) | Yes | Always on | Versioning always on, so old versions stay billed until removed |
+| [Upstash Blob](https://upstash.com/pricing/blob)                                    | $0.020          | $0.02       | 1 TB/mo         | 1     | 5 TB       | [Full](https://upstash.com/docs/blob/overall/quickstart)                                             | —           | —          | $0.02/GB egress past 1 TB/mo; no region selection           |
 | [Fastly Object Storage](https://www.fastly.com/products/storage)                    | $0.012          | $0          | Included w/ CDN | 1     | 5 TB       | [Full](https://docs.fastly.com/en/storage/)                                                          | No          | No         | Newer product, fewer features than mature providers         |
 
 `$0*` = Free egress with "reasonable use" policy — typically means egress cannot exceed storage volume. Check the provider's terms.
@@ -133,6 +134,7 @@ Real-world monthly cost for a common workload: **10 TB stored, 5 TB egress/month
 | OVHcloud      | $70     | $0     | $1    | $5    | **~$76**     |
 | Rabata        | $100    | $50    | $0    | $0    | **~$150**    |
 | STRG          | $68     | $0     | $0    | $0    | **~$68**     |
+| Upstash Blob  | $200    | $80    | $3    | $4.50 | **~$288**    |
 | Hetzner       | $52     | $40    | $1    | $5    | **~$98**     |
 | AWS S3        | $230    | $450   | $4    | $5    | **~$689**    |
 | GCS           | $200    | $600   | $4    | $5    | **~$809**    |
@@ -265,6 +267,7 @@ The most important number nobody compares: **what does it cost to leave?**
 | Impossible Cloud | $0          | **$0**              | ~9 days       | **Trivial**              |
 | Rabata           | $0.01/GB    | **$1,000**          | ~9 days       | Easy                     |
 | STRG             | $0          | **$0**              | ~9 days       | **Trivial**              |
+| Upstash Blob     | $0.02/GB    | **$2,000**          | ~9 days       | Moderate (1 TB free)     |
 | Storj            | $0.007/GB   | **$700**            | ~9 days       | Easy                     |
 | MinIO            | $0          | **$0**              | Your infra    | **Trivial** (you own it) |
 
@@ -386,6 +389,7 @@ What changed recently in the object storage landscape. See [`data/CHANGELOG.md`]
 
 ### Q4 2026
 - STRG: Added. $6.80/TB with all egress and standard API requests included, regions in US East and EU Central.
+- Upstash Blob: Added. $0.02/GB storage, 1 TB/mo of free egress per bucket on pay-as-you-go then $0.02/GB, global buckets with a built-in CDN and no region to choose.
 
 ### Q1 2026
 - OVHcloud: Dropped all egress fees (January 2026). Genuinely free, no fair-use policy.

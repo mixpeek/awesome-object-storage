@@ -6,6 +6,11 @@ For per-provider last-verified dates, see the `verified` field in each provider'
 
 ---
 
+## December 2026
+
+### Added
+- **Upstash Blob** — New provider. $0.02/GB/month storage, 1 TB/month of free egress per bucket on pay-as-you-go then $0.02/GB, 5 TB max object, free plan with 1 GB storage and 10 GB egress, global buckets with a built-in CDN and no region to choose. Sources: [upstash.com/pricing/blob](https://upstash.com/pricing/blob), [upstash.com/blob](https://upstash.com/blob), [upstash.com/docs/blob](https://upstash.com/docs/blob/overall/quickstart), [compliance](https://upstash.com/docs/common/help/compliance). (Dec 9)
+
 ## November 2026
 
 ### Added
