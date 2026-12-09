@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "id": "upstash-blob",
+  "name": "Upstash Blob",
+  "type": "edge",
+  "url": "https://upstash.com/blob",
+  "verified": "Dec 2026",
+  "bestFor": ["media", "startup"],
+  "migrationEase": "High (S3 compatible; works with the AWS SDK, the AWS CLI and other S3 tools)",
+  "gotchas": "Egress is free up to 1 TB/month per bucket on pay-as-you-go, then $0.02/GB. Reads and writes are billed per operation ($0.30/M and $4.50/M). No region selection: buckets are global.",
+  "pricing": {
+    "storageStd": 0.02,
+    "storageIA": null,
+    "storageArchive": null,
+    "storageDeep": null,
+    "egressPerGB": 0.02,
+    "egressFree": "1 TB/mo per bucket on pay-as-you-go (10 GB/mo on the free plan)",
+    "putPer1k": 0.0045,
+    "getPer1k": 0.0003,
+    "retrievalFee": "None",
+    "minRetention": "None",
+    "billing": "Monthly average storage (sampled daily)",
+    "freeTier": "1 GB + 10 GB egress + 10K reads/2K writes per month, per bucket"
+  },
+  "features": {
+    "tiers": 1,
+    "tierNames": "Standard",
+    "autoTier": false,
+    "notifyFormat": "Not published",
+    "s3Compat": "Full",
+    "apiDepth": "Not published"
+  },
+  "infrastructure": {
+    "durability": "Not published",
+    "availSLA": "Not published",
+    "regions": null,
+    "geoNA": true,
+    "geoEU": true,
+    "geoAPAC": true,
+    "multiRegion": true,
+    "edgePops": null,
+    "consistency": "Not published"
+  },
+  "performance": {
+    "ttfbP50": "Not published",
+    "ttfbP99": "Not published",
+    "throughput": "Not published",
+    "reqLimitGET": "Not published",
+    "reqLimitPUT": "Not published",
+    "throttle": "Not published"
+  },
+  "limits": {
+    "maxBuckets": "Not published",
+    "maxObjSize": "5 TB",
+    "maxMetaKB": "Not published"
+  },
+  "dataProtection": {
+    "replRPO": "N/A (global bucket)"
+  },
+  "advancedS3": {
+    "deltaIceberg": "Not published"
+  },
+  "compliance": {
+    "soc2": true,
+    "iso27001": false,
+    "gdpr": true
+  },
+  "ecosystem": {
+    "cdn": "Built-in (global CDN, no region to choose)",
+    "nativeAnalytics": "Not published"
+  }
+}
