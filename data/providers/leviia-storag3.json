@@ -1,0 +1,47 @@
+{
+  "id": "leviia-storag3",
+  "name": "Leviia Storag3",
+  "url": "https://www.leviia.com/en/object-storage/",
+  "pricing_url": "https://www.leviia.com/prix_faq_s3/",
+  "docs_url": "https://wiki.leviia.com/en/",
+  "s3_compat_url": "https://wiki.leviia.com/en/article/veeam-backup-replication-v12-create-your-leviia-repository-15kzmfb/",
+  "pricing": {
+    "storage_per_gb_month": 0.0108,
+    "egress_per_gb": 0,
+    "free_egress": "unlimited",
+    "get_per_1k": 0,
+    "put_per_1k": 0,
+    "delete_per_1k": 0,
+    "minimum_retention_days": 0,
+    "minimum_storage_charge_gb": 10000
+  },
+  "features": {
+    "s3_compatible": true,
+    "s3_compat_level": null,
+    "object_lock": true,
+    "versioning": true,
+    "server_side_encryption": null,
+    "sse_kms": null,
+    "max_object_size_tb": null,
+    "multipart_upload": true,
+    "presigned_urls": null,
+    "bucket_notifications": null,
+    "lifecycle_rules": true,
+    "replication": null,
+    "storage_tiers": 1,
+    "tier_names": ["Standard"]
+  },
+  "regions": ["fr"],
+  "gotchas": [
+    "10 TB minimum order, capacity reserved in 10 TB steps: you pay for the reserved capacity even if you store less",
+    "1-year minimum commitment",
+    "Data stored in France only, no regions outside France"
+  ],
+  "sources": [
+    "https://www.leviia.com/en/object-storage/",
+    "https://www.leviia.com/prix_faq_s3/",
+    "https://www.leviia.com/cgv/",
+    "https://wiki.leviia.com/en/article/leviia-configuration-for-immutability-with-veeam-backup-and-replication-1kr5efy/"
+  ],
+  "last_verified": "2026-12-16"
+}
