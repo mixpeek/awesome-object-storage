@@ -1,0 +1,62 @@
+{
+  "id": "bosbase",
+  "name": "BosBase",
+  "type": "selfhost",
+  "url": "https://www.bosbase.com",
+  "verified": "Dec 2026",
+  "bestFor": [
+    "aiml",
+    "media"
+  ],
+  "migrationEase": "Built-in VersityGW S3 endpoint with a POSIX backend. Check required S3 operations before migrating.",
+  "gotchas": "Set S3_PUBLIC_ENDPOINT to an address reachable by remote clients for presigned links. Objects are files on the host filesystem, so operators must plan their own backups.",
+  "pricing": {
+    "freeTier": "MIT-licensed software. Operators pay for infrastructure and bandwidth.",
+    "storageStd": null,
+    "storageIA": null,
+    "storageArchive": null,
+    "storageDeep": null,
+    "egressPerGB": null,
+    "putPer1k": null,
+    "getPer1k": null,
+    "retrievalFee": null,
+    "minRetention": null
+  },
+  "features": {
+    "s3Compat": "Interop",
+    "apiDepth": "S3 gateway via VersityGW, also accessible through BosBase HTTP and MCP storage tools.",
+    "tiers": null,
+    "tierNames": null,
+    "notifyFormat": null
+  },
+  "infrastructure": {
+    "durability": null,
+    "availSLA": null,
+    "regions": null,
+    "edgePops": null,
+    "consistency": null
+  },
+  "performance": {
+    "ttfbP50": null,
+    "ttfbP99": null,
+    "throughput": null,
+    "reqLimitGET": null,
+    "reqLimitPUT": null,
+    "throttle": null
+  },
+  "limits": {
+    "maxBuckets": null,
+    "maxMetaKB": null
+  },
+  "dataProtection": {
+    "replRPO": null
+  },
+  "advancedS3": {
+    "deltaIceberg": null
+  },
+  "ecosystem": {
+    "cdn": null,
+    "nativeCompute": null,
+    "nativeAnalytics": null
+  }
+}
