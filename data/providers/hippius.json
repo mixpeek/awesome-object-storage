@@ -1,0 +1,88 @@
+{
+  "id": "hippius",
+  "name": "Hippius Object Storage",
+  "type": "alternative",
+  "url": "https://hippius.com/s3-compatible",
+  "verified": "Dec 2026",
+  "bestFor": [
+    "backup",
+    "media",
+    "aiml"
+  ],
+  "migrationEase": "High (S3 compatible; endpoint, region, key and path-style swap)",
+  "gotchas": "Lifecycle rules are accepted but not applied, so nothing expires. Path-style addressing only. Single region, named \"decentralized\". Versioning cannot be suspended once enabled. No bucket notifications. Public buckets need $5 in total payments, or $1 paid plus 7 days of account age.",
+  "pricing": {
+    "storageStd": 0.006,
+    "storageIA": null,
+    "storageArchive": null,
+    "storageDeep": null,
+    "egressPerGB": 0,
+    "egressFree": "No egress fees",
+    "putPer1k": null,
+    "getPer1k": null,
+    "retrievalFee": "None",
+    "billing": "Hourly at $6 per TiB-month; flat monthly plans from $53 (10 TB)",
+    "freeTier": "2 GiB on sign-up; 10 GiB/mo after a $1 payment ($5 by card)"
+  },
+  "features": {
+    "tiers": 1,
+    "tierNames": "Standard",
+    "autoTier": false,
+    "versioning": true,
+    "lifecycle": false,
+    "objectLock": true,
+    "eventNotify": false,
+    "notifyFormat": "None",
+    "s3Compat": "Full",
+    "apiDepth": "Moderate (core S3, multipart, bucket policies, ACLs, CORS, Object Lock; no lifecycle, S3 Select or POST uploads)"
+  },
+  "infrastructure": {
+    "durability": "Not published",
+    "availSLA": "Not published",
+    "regions": 1,
+    "multiRegion": false,
+    "edgePops": null,
+    "consistency": "Not published"
+  },
+  "performance": {
+    "ttfbP50": "Not published",
+    "ttfbP99": "Not published",
+    "throughput": "Not published",
+    "reqLimitGET": "Not published",
+    "reqLimitPUT": "Not published",
+    "throttle": "Not published"
+  },
+  "limits": {
+    "maxBuckets": "Not published",
+    "maxObjSize": "5 TiB (multipart, parts up to 512 MiB)",
+    "maxMetaKB": "Not published"
+  },
+  "dataProtection": {
+    "replication": false,
+    "replRPO": "N/A",
+    "softDelete": true,
+    "legalHold": true
+  },
+  "advancedS3": {
+    "selectQuery": false,
+    "batchOps": false,
+    "accessLog": false,
+    "deltaIceberg": "None"
+  },
+  "security": {
+    "sseS3": true,
+    "encryptDefault": true
+  },
+  "compliance": {
+    "soc2": false,
+    "hipaa": false,
+    "iso27001": false,
+    "gdpr": false
+  },
+  "ecosystem": {
+    "cdn": "Hippius CDN (cache nodes in France and Australia)",
+    "staticHost": false,
+    "transferAccel": false,
+    "nativeAnalytics": "None"
+  }
+}
