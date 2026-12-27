@@ -324,6 +324,7 @@ The most important number nobody compares: **what does it cost to leave?**
 - [Backblaze Super Slurper](https://www.backblaze.com/docs/cloud-storage-super-slurper) - Backblaze runs the migration for you, server-side. No egress from B2's side. Fast and free.
 - [Migrating from S3 to R2 (Cloudflare)](https://developers.cloudflare.com/r2/data-migration/sippy/) - Sippy is Cloudflare's incremental migration tool. It proxies reads to S3 and copies objects to R2 on first access.
 - [AWS S3 Batch Operations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/batch-ops.html) - For large-scale operations within AWS (copying, tagging, restoring from Glacier).
+- [s3-orchestrator](https://github.com/afreidah/s3-orchestrator) - S3 proxy that presents several providers as one endpoint. Draining a backend moves its objects to the others while reads and writes continue.
 
 **Key tip**: Always verify object integrity after migration. Use `rclone check` or compare ETags (but note that ETag calculation differs across providers for multipart uploads).
 
